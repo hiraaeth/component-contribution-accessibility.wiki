@@ -3,7 +3,8 @@ Create high-fidelity visual examples for accessibility using the following guida
 ## Annotation assets
 Use purple 80, 1 px stroke semi-circles and linear lines, and 12x12 px triangles for consistency. Make sure the text in visual that describes what each key does is specific to component.
 
-<img width="528" alt="Screenshot 2023-06-19 at 1 44 59 PM" src="https://github.com/hiraaeth/component-contribution-accessibility/assets/54212671/6caac50d-c3d7-4333-9e64-978312c12f0c">
+<img width="568" alt="Screenshot 2023-06-19 at 4 28 27 PM" src="https://github.com/hiraaeth/component-contribution-accessibility/assets/54212671/6ebe5473-cb53-4454-aa8f-3ccf8582d3fe">
+
 
 ## Layout and positioning
 Use the vertical or horizontal layout best suited for your component.
@@ -24,4 +25,5 @@ Use the vertical or horizontal layout best suited for your component.
 * 8 px between each line of keyboard operation
 * 2 px between keys and text
 
+<img width="568" alt="Screenshot 2023-06-19 at 4 27 52 PM" src="https://github.com/hiraaeth/component-contribution-accessibility/assets/54212671/a4467882-2f08-4d7d-b29c-bc7ff20281f2">
 
