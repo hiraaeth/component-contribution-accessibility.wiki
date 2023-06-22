@@ -32,7 +32,7 @@ Create a low fidelity visual for the keyboard interactions. Duplicate this [figm
 <img width="951" alt="Screenshot 2023-06-22 at 11 42 48 AM" src="https://github.com/hiraaeth/component-contribution-accessibility/assets/54212671/48ba3e73-16fb-4b7b-9766-e48b5ad5a0f0">
 
 ## 3. Provide visual states
-These are states for accessibility, in addition to what Carbon may require.
+These are states for accessibility, in addition to what Carbon may require. 
 
 <img width="934" alt="Screenshot 2023-06-22 at 11 41 04 AM" src="https://github.com/hiraaeth/component-contribution-accessibility/assets/54212671/85cfbcf6-7f33-4cc5-8b63-fe66878191a5">
 
