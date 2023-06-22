@@ -1,7 +1,7 @@
 Create high-fidelity visual examples for accessibility using the following guidance and style guide for consistency, and provide appropriate supporting text. 
 
 ## Annotation assets
-Use the following annotations to document keyboard interactions in your visual image examples.
+Use the following annotations to document keyboard interactions in your visual image examples. Duplicate this [figma file](https://www.figma.com/file/PmSOwLS3ldpSQtUf4xlaLD/keyboard-interaction-visual?type=design&node-id=434-4103&mode=design&t=Y4L8R00aSYKwNqI5-0) to use the provided assets.
 
 <img width="514" alt="Screenshot 2023-06-22 at 11 49 39 AM" src="https://github.com/hiraaeth/component-contribution-accessibility/assets/54212671/c352e2fb-d2c4-499e-95c1-8245af80ad6a">
 
