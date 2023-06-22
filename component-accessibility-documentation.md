@@ -1,4 +1,4 @@
-Complete the following steps and submit to Carbon for review to fulfill the accessibility portion of the [component contribution process](https://carbondesignsystem.com/contributing/component/). 
+Complete the following steps and submit your github issue to Carbon for review to fulfill the accessibility portion of the [component contribution process](https://carbondesignsystem.com/contributing/component/). 
 
 1. Define component
 2. Document keyboard interactions
