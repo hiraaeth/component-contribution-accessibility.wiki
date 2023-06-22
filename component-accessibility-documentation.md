@@ -29,7 +29,7 @@ Select all that apply to your component:
 
 Create a low fidelity visual for the keyboard interactions. Duplicate this [figma file](https://www.figma.com/file/PmSOwLS3ldpSQtUf4xlaLD/lo-fi-keyboard-interaction-visual?type=design&node-id=434-4103&t=kO1MZkuNTKMIAj0h-0) to use the provided assets. 
 
-<img width="636" alt="Screenshot 2023-06-19 at 1 10 21 PM" src="https://github.com/hiraaeth/component-contribution-accessibility/assets/54212671/0f0f36a0-536b-4577-88f2-8b4a04c18eeb">
+<img width="951" alt="Screenshot 2023-06-22 at 11 42 48 AM" src="https://github.com/hiraaeth/component-contribution-accessibility/assets/54212671/48ba3e73-16fb-4b7b-9766-e48b5ad5a0f0">
 
 ## 3. Provide visual states
 These are states for accessibility, in addition to what Carbon may require.
