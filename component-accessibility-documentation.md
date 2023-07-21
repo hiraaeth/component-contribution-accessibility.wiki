@@ -8,6 +8,8 @@ Complete the following steps and submit your [Github issue](https://github.com/c
 
 _*variants are only when the interaction differs from default component, not when there are only visual differences_
 
+_*if the child/subcomponent is non-interactive, visual states may not be needed_
+
 ## 1. Define component
 
 **Component type**
