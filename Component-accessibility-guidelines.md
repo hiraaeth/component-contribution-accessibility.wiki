@@ -16,20 +16,20 @@ These are states for accessibility, in addition to what Carbon may require.
 ## Additional examples
 
 ### Keyboard interactions
-– [Data table](https://carbondesignsystem.com/components/data-table/accessibility)
-– [Slider](https://carbondesignsystem.com/components/slider/accessibility)
-– [Content switcher](https://carbondesignsystem.com/components/content-switcher/accessibility)
+* [Data table](https://carbondesignsystem.com/components/data-table/accessibility)
+* [Slider](https://carbondesignsystem.com/components/slider/accessibility)
+* [Content switcher](https://carbondesignsystem.com/components/content-switcher/accessibility)
 
 ### Variants
-– [Dropdown](https://carbondesignsystem.com/components/dropdown/accessibility)
-– [Code snippet](https://carbondesignsystem.com/components/code-snippet/accessibility)
-– [Text input](https://carbondesignsystem.com/components/text-input/accessibility)
+* [Dropdown](https://carbondesignsystem.com/components/dropdown/accessibility)
+* [Code snippet](https://carbondesignsystem.com/components/code-snippet/accessibility)
+* [Text input](https://carbondesignsystem.com/components/text-input/accessibility)
 
 ### Components with child/subcomponents
-– [Accordion](https://carbondesignsystem.com/components/accordion/accessibility)
-– [Dropdown](https://carbondesignsystem.com/components/dropdown/accessibility)
-– [Toggletip](https://carbondesignsystem.com/components/toggletip/accessibility)
+* [Accordion](https://carbondesignsystem.com/components/accordion/accessibility)
+* [Dropdown](https://carbondesignsystem.com/components/dropdown/accessibility)
+* [Toggletip](https://carbondesignsystem.com/components/toggletip/accessibility)
 
 ### Others
-* – For labeling and states, see [accordion](https://carbondesignsystem.com/components/accordion/accessibility).
-* – For grouping, see [checkbox](https://carbondesignsystem.com/components/checkbox/accessibility).
+* For labeling and states, see [accordion](https://carbondesignsystem.com/components/accordion/accessibility).
+* For grouping, see [checkbox](https://carbondesignsystem.com/components/checkbox/accessibility).
