@@ -31,5 +31,5 @@ These are states for accessibility, in addition to what Carbon may require.
 – [Toggletip](https://carbondesignsystem.com/components/toggletip/accessibility)
 
 ### Others
-– For labeling and states, see [accordion](https://carbondesignsystem.com/components/accordion/accessibility).
-– For grouping, see [checkbox](https://carbondesignsystem.com/components/checkbox/accessibility).
+* – For labeling and states, see [accordion](https://carbondesignsystem.com/components/accordion/accessibility).
+* – For grouping, see [checkbox](https://carbondesignsystem.com/components/checkbox/accessibility).
