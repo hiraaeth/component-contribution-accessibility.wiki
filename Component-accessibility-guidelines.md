@@ -3,8 +3,7 @@ Examples and guidance for submitting [component accessibility deliverables](http
 ## Keyboard interaction visual examples
 
 In the early stages of contribution, only low fidelity visuals are required. 
-
-_Create [high fidelity visuals](https://github.com/hiraaeth/component-contribution-accessibility/wiki/High-fidelity-keyboard-interaction-visuals) when the component is ready to be published._
+_*Create [high fidelity visuals](https://github.com/hiraaeth/component-contribution-accessibility/wiki/High-fidelity-keyboard-interaction-visuals) when the component is ready to be published._
 
 <img width="951" alt="Screenshot 2023-06-22 at 11 42 48 AM" src="https://github.com/hiraaeth/component-contribution-accessibility/assets/54212671/48ba3e73-16fb-4b7b-9766-e48b5ad5a0f0">
 
