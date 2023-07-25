@@ -13,3 +13,23 @@ These are states for accessibility, in addition to what Carbon may require.
 
 <img width="934" alt="Screenshot 2023-06-22 at 11 41 04 AM" src="https://github.com/hiraaeth/component-contribution-accessibility/assets/54212671/85cfbcf6-7f33-4cc5-8b63-fe66878191a5">
 
+## Additional examples
+
+### Keyboard interactions
+– [Data table](https://carbondesignsystem.com/components/data-table/accessibility)
+– [Slider](https://carbondesignsystem.com/components/slider/accessibility)
+– [Content switcher](https://carbondesignsystem.com/components/content-switcher/accessibility)
+
+### Variants
+– [Dropdown](https://carbondesignsystem.com/components/dropdown/accessibility)
+– [Code snippet](https://carbondesignsystem.com/components/code-snippet/accessibility)
+– [Text input](https://carbondesignsystem.com/components/text-input/accessibility)
+
+### Components with child/subcomponents
+– [Accordion](https://carbondesignsystem.com/components/accordion/accessibility)
+– [Dropdown](https://carbondesignsystem.com/components/dropdown/accessibility)
+– [Toggletip](https://carbondesignsystem.com/components/toggletip/accessibility)
+
+### Others
+– For labeling and states, see [accordion](https://carbondesignsystem.com/components/accordion/accessibility).
+– For grouping, see [checkbox](https://carbondesignsystem.com/components/checkbox/accessibility).
