@@ -35,3 +35,8 @@ These are states for accessibility, in addition to what Carbon may require.
 * For grouping, see [checkbox](https://carbondesignsystem.com/components/checkbox/accessibility).
 * For error handling, see [number input](https://carbondesignsystem.com/components/number-input/accessibility)
 
+## Need help from the accessibility team?
+* Ask questions on [slack](https://ibm-studios.slack.com/archives/C036P1CTN)
+* Join [IBM Accessibility office hours](https://ec.yourlearning.ibm.com/w3/series/10338529?layout=grid)
+* Learn more from IBM Accessibility's [tools and guidance](https://www.ibm.com/able/toolkit)
+
